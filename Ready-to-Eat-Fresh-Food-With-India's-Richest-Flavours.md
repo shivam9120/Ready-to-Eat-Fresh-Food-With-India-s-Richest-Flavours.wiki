@@ -1,0 +1,17 @@
+
+Ready to eat foods are the food items that can be easily consumed without putting in lots of effort in preparing. You just need to heat them under the temperature mentioned on the label. These are easy to prepare and serve food items that you can consume at any hour of the day. With the changing lifestyle, people have become so busy in their life that they barely find time to prepare a proper healthy meal, and as a result, they shift to consuming unhealthy, oily junk foods that usually affect the liver and overall health. But, we at [Haldiram's UK](https://haldiramuk.com/) offer the best alternative for all your unhealthy eating problems. We have introduced the best flavour and different variety of ready to cook meals for our customers so that they can easily consume healthy food items even during the busiest schedule. Ready to eat foods are the best alternative that you can rely on any time without worrying about taking out time, especially for cooking. These food items can be refrigerated, have a longer shelf-life, and require minimal heating. Haldiram's not only offers ready to cook meals, but it even offers ready to eat snacks and sweets that you can munch at any hour of the day, either during the breaks, with tea, or when you crave something tasty. Here are some of the ready to eat foods options that you can consider whenever you crave something healthy and tasty during your busy schedules:
+
+## Baked Goods
+
+Baked goods like bread and doughnuts that are served at room temperature are considered ready to eat food items as they require minimal heating before consumption and can be easily consumed. Have tasty baked products in just a few minutes and meet your cravings in just no time.
+
+## Shelf-Stable Foods
+
+Shelf-stable ready to eat food items can be easily stored at room temperature without worrying about contamination. It contains dry food items like chips, crackers, namkeens, nut mixtures, and canned food items like tomato sauce that one can consume in the exact way they are. 
+
+## Ready-to-Eat Meals
+
+Ready-to-eat meals are the most sought option if you cannot cook a proper meal and still want to consume healthy, appetite-fulfilling meals. Haldiram's UK offer various options that you can rely on, like minute **khana paneer makhani**, mutter paneer, **dal tadka**, dal makhani and many more. You need to heat the meal under a certain temperature for a few minutes before consuming it to ensure that the food is served hot.
+> > ![hadiram mutter paneer](https://haldiramuk.com/product/mutter-paneer/)
+
+Haldiram UK offers ready-to-cook meals with India's richest authentic flavours and spices. We offer a wide range of options from which you can choose according to your taste. Each item on our menu is freshly prepared with the best ingredients and are natural and preservatives free. Haldiram's UK offers a complete solution to all those who want to care for their health even when they do not have time to cook. [Haldiram ready-to-eat food](https://haldiramuk.com/product-category/ready-to-eat-heat-n-eat/) is known for its various options, taste, and hygienic ingredients. Do you crave ready to eat Indian food in UK? Worry not! Haldiram's- an Indian food brand has set its store overseas to offer tasty, healthy food items to people outside India as well. Visit or the nearest store to buy ready to eat foods.
